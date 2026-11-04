@@ -1,0 +1,10 @@
+target/
+data/*.db
+.vscode/
+.DS_Store
+import/
+dependency-reduced-pom.xml
+dist/
+build-input/
+.idea/
+.idea/
