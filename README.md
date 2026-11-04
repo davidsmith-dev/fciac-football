@@ -4,7 +4,7 @@ A Java desktop app (Swing window) backed by a SQLite database, plus a console me
 football teams, players, game results, and player stats; shows standings, rosters, and search; and
 predicts rankings and matchup scores with a rating algorithm written in Java (Elo-style, not SQL).
 
-Built for the APCS-A Capstone: Java + Relational Database.
+Built for the Capstone: Java + Relational Database.
 
 **Target user:** a coach, player, or fan who wants to look up standings, rosters, and leaders, and
 see which team a matchup favors.
