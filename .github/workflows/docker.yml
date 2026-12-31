@@ -8,5 +8,5 @@ jobs:
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
       - run: mvn -q package
+      # Dockerfile.gui is not built here because it needs the import/ folder, which is not on GitHub
       - run: docker build -t fciac-football .
-      - run: docker build -f Dockerfile.gui -t fciac-football-gui .
